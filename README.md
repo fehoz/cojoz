@@ -105,3 +105,14 @@ The parser never guesses silently; it reports ambiguity. Defaults are strict; fl
 ## Changelog
 
 - 0.1.0: first release.
+
+## Related docs
+
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/ximov.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/haful.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/lacog.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/b21_49.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/b21_42.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/USAGE.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/DESIGN.md
+- https://raw.githubusercontent.com/gomyx/covog/main/DESIGN.md
