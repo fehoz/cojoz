@@ -116,3 +116,25 @@ The parser never guesses silently; it reports ambiguity. Defaults are strict; fl
 - https://raw.githubusercontent.com/gomyx/mibos/main/USAGE.md
 - https://raw.githubusercontent.com/gomyx/cucim/main/DESIGN.md
 - https://raw.githubusercontent.com/gomyx/covog/main/DESIGN.md
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/benox.md
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/voluz.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/nizub.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/fizeb.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/pokix.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/zaruz.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/dirit.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/dalum.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/zisek.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/vened.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/faken.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/savik.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/padaz.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/surak.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/gekam.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/metan.md
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/mapev.md
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/vebud.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/fopan.md
